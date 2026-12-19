@@ -905,7 +905,7 @@ dependencies = [
 
 [[package]]
 name = "openstack-nova"
-version = "2026.2.0"
+version = "34.1.0"
 dependencies = [
  "chrono",
  "openstack-core",
