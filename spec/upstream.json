@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/compute",
+  "source_path": "openstack_types/data/compute/v2.104.yaml",
+  "versioned": true,
+  "sha256": "559f2cd85da3cb510f46d0d155ac0e74a10f6917de86dc02f4c7bdd0dd864805",
+  "spec_version": "2.104",
+  "title": "OpenStack Compute API"
+}
